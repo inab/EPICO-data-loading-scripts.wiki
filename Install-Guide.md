@@ -94,4 +94,4 @@ The data sources used by these scripts are both third party places like [EnsEMBL
 
   The instance should have `http.compression` parameter set to `true` in its `elasticsearch.yml` configuration file, so query results are compressed before being sent, in order to speed up the network transfers.
 
-Once at this point, 
+Once at this point, we have to setup a configuration profile and run the programs, which is explained in the [Data Loading Guide](Data-Loading-Guide).
